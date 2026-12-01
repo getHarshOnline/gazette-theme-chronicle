@@ -1,6 +1,6 @@
 # gazette-theme-chronicle
 
-Chronicle is the Gazette world used by getHarsh: a personal encounter carried by warm stock, soft Fraunces type and exact supporting evidence. Its accepted portrait responds to attention and reveals an aligned figure and world, with complete introduction and onward choices. [WORLD.md](WORLD.md) explains the design, page ranges and chronological studies still to draw.
+Chronicle is the Gazette world used by getHarsh: the theme that gives its pages their type, material, light and motion. It carries a personal encounter on warm stock, in soft Fraunces type, with exact supporting evidence. Its accepted portrait responds to attention and reveals the aligned figure and world beneath it, while the introduction and onward choices stay complete. [WORLD.md](WORLD.md) explains the design, page ranges and chronological studies still to draw.
 
 [![getHarsh Home with native Chronicle motion](docs/preview.gif)](https://getharsh.in/)
 

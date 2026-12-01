@@ -1,8 +1,8 @@
 # Composing Chronicle pages
 
-Personal accounts select `chronicle/about.html`, which inherits Base’s About composition. Section headings belong within its account and margin composition; length alone does not call for an article outline. `chronicle/article-services.html` adds the shared closing invitation to an explicitly selected reading page; the publication chooses it for the permitted content identity.
+This guide describes the selectors, portrait bindings and authoring forms that compose Chronicle pages. The [presentation package](../presentation.toml) declares exact components and resources. The workspace binds `shared/portrait.mjs` and `shared/portrait.css` for the selected portrait geometry and registration. Home passes its native page-resource list to Base’s continuous-portrait player so declared image renditions serve the same registered model in local and public builds.
 
-The [presentation package](../presentation.toml) declares exact components and resources. The workspace binds `shared/portrait.mjs` and `shared/portrait.css` for the selected portrait geometry and registration. Home passes its native page-resource list to Base’s continuous-portrait player so declared image renditions serve the same registered model in local and public builds.
+Personal accounts select `chronicle/about.html`, which inherits Base’s About composition. Section headings belong within its account and margin composition; length alone does not call for an article outline. `chronicle/article-services.html` adds the shared closing invitation to a reading page; it appears only where the publication selects it explicitly, for the permitted content identity.
 
 ## Encounter and pursuit directory
 
@@ -12,7 +12,7 @@ Supporting encounter choices accept an optional decorative image in their Markdo
 
 The encounter's optional `room` treatment composes text over a supplied wide view and switches to its second, vertical image on handhelds. Its `detail` treatment places copy in the wide view's upper-left field and precedes the full image on handhelds. These treatments require art composed for those text regions; they do not animate or establish camera continuity.
 
-The selected character encounter and interior pages share a masthead: identity and search on the left, destination pills and utilities on the right, recomposed as a native menu in hand. The controller-bound Home masthead stays fixed as the encounter scrolls; its existing portrait ground and shared film-ink support keep navigation readable. The no-controller navigation remains in ordinary flow. Scene material changes to stock or walnut when entering an account or reading page; navigation geometry and type roles remain connected.
+The selected character encounter and interior pages share a masthead: identity and search on the left, destination pills and utilities on the right, recomposed as a native menu on handhelds. Once Base's navigation controller is ready (`docs/navigation-and-footer.md`), the Home masthead stays fixed as the encounter scrolls, and its existing portrait ground and shared film-ink support keep navigation readable. Without the controller, navigation stays in ordinary flow. Scene material changes to stock or walnut when entering an account or reading page; navigation geometry and type roles remain connected.
 
 About's continuous copy remains beside its heading on wide screens and follows it in source order on handhelds. Base owns all controls and reading apparatus.
 

@@ -6,7 +6,7 @@ Chronicle is getHarsh’s personal world. Its accepted opening pairs a centred p
 
 Envelope: Authored.
 
-A personal authored publication: present questions, writing, work and an About account, with attributable evidence where it supports a claim. Dominant tasks: encounter the person and their inquiry, read their writing, and understand an experience in depth. Chronology serves an ordered career account; it is not the structure of every arrival. The world is authored and human, less institutional than its siblings.
+A personal authored publication: present questions, writing, work and an About account, with attributable evidence where it supports a claim. Dominant tasks: encounter the person and their inquiry, read their writing, and understand an experience in depth. Chronology serves an ordered career account, and other pages keep the structure their own task needs. The world is authored and human, less institutional than its siblings.
 
 ## Character
 
@@ -36,14 +36,14 @@ The table distinguishes the current expression from the chronological motifs sti
 | Optical depth | Reading stays on a flat surface. The registered reveal connects person and wider world; translucent choices sit above it. A margin remains a column, not a floating layer. | `world.depth.*` describes intended depth; source geometry and the actual optical recipes determine the present composition. |
 | Expressive motion curve | Base owns portrait response, reveal and typing. Choice imagery moves inward on pointer attention; keyboard and reduced-motion states retain immediate access. | `world.motion.expressive-easing`, `.expressive-scale`, `.decay` describe gentle opening in place, no latch or overshoot and quiet settling. The proposed chronological motion is not implemented. |
 
-Accent is a warm amber with a derived darker ink for text where the pure accent fails contrast (`world.*.accent`, `world.*.focus`). With accent removed the world still reads through its registered portrait, warm material and soft display serif against the system voice. Entry nodes and marginal proof are further directions, not substitutes for the current encounter.
+Accent is a warm amber with a derived darker ink for text where the pure accent fails contrast (`world.*.accent`, `world.*.focus`). With accent removed the world still reads through its registered portrait, warm material and soft display serif against the system voice. Entry nodes and marginal proof are further directions for an ordered account, and the current encounter keeps its place.
 
 The scene's illumination and a person's movement belong to its geography and action. Lamp-ember interface state does not dictate every painted light source. A room, a folio or a notebook can serve an encounter without becoming a compulsory navigation system.
 
 ## Material and light
 
 - **Registers:** stock carries the record; sheet carries marginal proof; anodised only for the command surface; emulsion carries authored imagery without texturing ordinary reading.
-- **What emits and why:** current controls mark attention with lamp-ember light. A future chronological treatment would mark the focused entry and reader position, never the latest date as machine state. Editorial currency belongs in position and text, not telemetry.
+- **What emits and why:** current controls mark attention with lamp-ember light. A future chronological treatment would light the focused entry and the reader's position. What is editorially current is told by the text and its place on the page; the latest date never glows like a live status light.
 - **Decay:** quiet, fading as focus moves on.
 
 ## States and contexts
@@ -71,9 +71,9 @@ Baseline gives the least expression a page should show; Peak gives the most. The
 | Index (writing or work) | Rows follow configured order, with dates where supplied and useful context beside each title. An authored pursuit directory may pair independent destinations with complete illustrative views; its peak is the selected relationship between description and image, not a cinematic scene. | 1 | 2 |
 | Utility (contact, legal) | Complete and calm. Peak at the contact details, set on sheet in the margin like proof. | 0 | 1 |
 
-About takes the task of its actual account. The authored `chronicle/about.html` selector maps it to Sequence, with section headings beside the continuing account. `chronicle/home.html` and `chronicle/projects.html` select Home and Index independently. Routes do not choose these forms; the author does. About's account does not acquire an article outline or reading rails because it is long. Its section headings belong within the account's composition. When Home includes pursuit choices, their anatomy matches the project index and belongs within the personal encounter. Omit that group when a direct onward action serves the encounter better. The fuller About account remains distinct.
+About takes the page mode its account needs: the authored `chronicle/about.html` selector maps it to Sequence, with section headings beside the continuing account. `chronicle/home.html` and `chronicle/projects.html` select Home and Index independently. Routes do not choose these forms; the author does. About's account does not acquire an article outline or reading rails because it is long. Its section headings belong within the account's composition. When Home includes pursuit choices, their anatomy matches the project index and belongs within the personal encounter. Omit that group when a direct onward action serves the encounter better. The fuller About account remains distinct.
 
-Writing indexes retain Peak 1. Illustrated project catalogues use Base's Arc Carousel with shared Folder cards at Peak 2 when Content supplies distinct views and real destinations. Each entry carries its native landing link, artwork and complete description. Base owns selection, controls and the complete static rendition; the world supplies its warm material and human-scale type. The catalogue connects independent pursuits without implying ownership, and its artwork remains an illustration rather than evidence.
+Writing indexes retain Peak 1. Illustrated project catalogues use Base's Arc Carousel with shared Folder cards at Peak 2 when Content supplies distinct views and real destinations. Each entry carries its native landing link, artwork and complete description. Base owns selection, controls and the complete static rendition; the world supplies its warm material and human-scale type. The catalogue connects independent pursuits and its artwork illustrates them without serving as evidence; "Why it has this shape" gives the reason participation and ownership stay distinct.
 
 The selected `chronicle/collection-directory.html` uses Base’s bookmark anatomy and responsive behavior. This world supplies its material and typography; titles, premises and destinations remain complete. Ordinary article indexes retain Base’s compact reading rows.
 
@@ -94,7 +94,7 @@ The selected `chronicle/collection-directory.html` uses Base’s bookmark anatom
 
 ## Not yet drawn
 
-The accepted opening is the portrait and reveal. These chronological studies have not been implemented and belong only to an ordered account with real evidence; Home’s present inquiry does not call for them.
+The accepted opening is the portrait and reveal. These chronological studies belong only to an ordered account with real evidence.
 
 - **Spine:** entries as nodes laid down in order along the spine, the oldest lowest, the entry in focus lit.
 - **Proof plate:** a marginal plate beside an entry in which the proofs are laid down in date order, the oldest lowest; only when the proof is real.
