@@ -263,7 +263,7 @@
 
 
 @layer world {
-  .shell__dialog { background: var(--color-sheet); border-radius: var(--radius-preview-frame); }
+  :is(.shell__dialog,.analytics-banner) { background: var(--color-sheet); border-radius: var(--radius-preview-frame); }
   :is(.shell__close,.reading-notes-trigger) {
     --control-font-family: var(--type-family-reading); --control-font-size: var(--type-size-meta);
     --control-inset-inline: var(--space-4);
